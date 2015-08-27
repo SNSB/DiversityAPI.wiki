@@ -1,2 +1,2 @@
 ### TODO
-* Check Assumption that IDs returned by TaxonListForUser are unique for the server, not just the catalog
+* Compute TaxonListForUser list ids via a hash to ensure they are unique for the server if not more
