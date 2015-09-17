@@ -17,18 +17,18 @@ where _{collectionID}_ is an integer id
 ### Field Data
 **Event Series**  
 POST /series/  
-GET /series/?q=<querystring>[&page=<#page>]
-GET|POST /series/{seriesID}/localisation
+GET /series/?q=<querystring>[&page=<#page>]  
+GET|POST /series/{seriesID}/localisation  
 GET /series/{seriesID}  
 GET /series/{seriesID}/events  
 GET /series/none/events  
 
 **Events**  
 POST /event/  
-GET /event/?q=<querystring>[&page=<#page>]
+GET /event/?q=<querystring>[&page=<#page>]  
 GET /event/{eventID}  
 GET /event/{eventID}/specimen  
-POST /event/{eventID}/multimedia
+POST /event/{eventID}/multimedia  
 
 **Specimen**
 POST /specimen/  
@@ -37,7 +37,7 @@ GET /specimen/{specimenID}/identification
 POST /specimen/{specimenID}/multimedia  
 
 **Identifications**  
-POST /identification
-GET /identification/{identificationID}
-GET /identification/{identificationID}/subidentification
+POST /identification  
+GET /identification/{identificationID}  
+GET /identification/{identificationID}/subidentification  
 POST /identification/{identificationID}/multimedia  
