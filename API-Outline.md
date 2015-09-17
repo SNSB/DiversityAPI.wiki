@@ -17,7 +17,7 @@ where _{collectionID}_ is an integer id
 ### Field Data
 **Event Series**  
 POST /series/  
-GET /series/?q=<querystring>[&page=<#page>]  
+GET /series/?q=\<querystring\>[&page=<#page>]  
 GET|POST /series/{seriesID}/localisation  
 GET /series/{seriesID}  
 GET /series/{seriesID}/events  
@@ -25,7 +25,7 @@ GET /series/none/events
 
 **Events**  
 POST /event/  
-GET /event/?q=<querystring>[&page=<#page>]  
+GET /event/?q=\<querystring\>[&page=<#page>]  
 GET /event/{eventID}  
 GET /event/{eventID}/specimen  
 POST /event/{eventID}/multimedia  
