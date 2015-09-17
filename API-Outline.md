@@ -1,10 +1,12 @@
 ## Collection API
-- Available Collection Servers  
-  GET /api/collection/
+**Available Collection Servers**  
+GET /api/collection/
 
-**The following Collection operations use the prefix:**  
-_/api/collection/{collectionID}_  
-where _{collectionID}_ is an integer id 
+**Projects**  
+GET /api/collection/{collectionID}/project
+
+**The following operations use the prefix:**  
+_/api/collection/{collectionID}/project/{projectID}_  
 
 ### Taxon Lists
 - Lists  
