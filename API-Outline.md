@@ -1,4 +1,11 @@
+## Authentication API
+
+Use OAUTH2 to obtain an authentication token.
+
 ## Collection API
+
+The Collection API uses bearer token authentication.
+
 **Available Collection Servers**  
 GET /api/collection/
 
